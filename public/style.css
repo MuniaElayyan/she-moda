@@ -91,3 +91,6 @@ footer h4{color:var(--pk2);margin-bottom:10px}footer .fin a{display:block;paddin
 .stars{display:flex;gap:4px;margin:2px 0 4px}.stars button{font-size:2.1rem;line-height:1;color:#ffffff30;transition:.2s}.stars button.on{color:var(--gd);transform:scale(1.1)}.stars button:hover{transform:scale(1.25)}
 .mapcard b{font-size:1.4rem}.mapcard i{font-style:normal;background:var(--gd);color:#2a1420;padding:6px 18px;border-radius:99px;font-weight:700;justify-self:center}
 @media(max-width:760px){.tiles{grid-template-columns:repeat(2,1fr);gap:12px}.tb{padding:12px}.tb b{font-size:1rem}#catpage{padding-top:90px}}
+
+.szp{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}.szp button{min-width:48px;padding:8px 14px;border-radius:12px;border:1.5px solid #ffffff33;font-weight:700;transition:.2s}.szp button:hover{border-color:var(--gd)}.szp button.on{background:var(--gd);color:#2a1420;border-color:var(--gd)}
+.add.off{background:#ffffff1a;color:var(--mut);cursor:default}
